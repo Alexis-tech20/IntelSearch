@@ -1,0 +1,26 @@
+# Virtual envirnment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc 
+
+# Secrets
+.env
+
+# Test cache
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Generated data
+data/processed/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
