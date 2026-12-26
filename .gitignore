@@ -24,3 +24,13 @@ data/processed/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Download datasets
+data/raw/*.json
+
+# Generated datasets
+data/processed/
+
+# Coverage reports
+.coverage
+htmlcov/
